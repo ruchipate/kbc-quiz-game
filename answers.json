@@ -1,0 +1,603 @@
+[
+    {
+      "id": 1,
+      "correct_answer": "Mars"
+    },
+    {
+      "id": 2,
+      "correct_answer": "Tokyo"
+    },
+    {
+      "id": 3,
+      "correct_answer": "Hydrogen"
+    },
+    {
+      "id": 4,
+      "correct_answer": "Alexander Graham Bell"
+    },
+    {
+      "id": 5,
+      "correct_answer": "Skin"
+    },
+    {
+      "id": 6,
+      "correct_answer": "Iron"
+    },
+    {
+      "id": 7,
+      "correct_answer": "Kangchenjunga"
+    },
+    {
+      "id": 8,
+      "correct_answer": "Punjab"
+    },
+    {
+      "id": 9,
+      "correct_answer": "Rabindranath Tagore"
+    },
+    {
+      "id": 10,
+      "correct_answer": "Kolkata"
+    },
+    {
+      "id": 11,
+      "correct_answer": "Barometer"
+    },
+    {
+      "id": 12,
+      "correct_answer": "Biology"
+    },
+    {
+      "id": 13,
+      "correct_answer": "Rabindranath Tagore"
+    },
+    {
+      "id": 14,
+      "correct_answer": "Yellow"
+    },
+    {
+      "id": 15,
+      "correct_answer": "Madhya Pradesh"
+    },
+    {
+      "id": 16,
+      "correct_answer": "Rupee"
+    },
+    {
+      "id": 17,
+      "correct_answer": "Photosynthesis"
+    },
+    {
+      "id": 18,
+      "correct_answer": "100°C"
+    },
+    {
+      "id": 19,
+      "correct_answer": "Bengaluru"
+    },
+    {
+      "id": 20,
+      "correct_answer": "Peacock"
+    },
+    {
+      "id": 21,
+      "correct_answer": "Gravitational force"
+    },
+    {
+      "id": 22,
+      "correct_answer": "New Delhi"
+    },
+    {
+      "id": 23,
+      "correct_answer": "Femur"
+    },
+    {
+      "id": 24,
+      "correct_answer": "Jawaharlal Nehru"
+    },
+    {
+      "id": 25,
+      "correct_answer": "300,000 km/s"
+    },
+    {
+      "id": 26,
+      "correct_answer": "Chennai"
+    },
+    {
+      "id": 27,
+      "correct_answer": "Milky Way"
+    },
+    {
+      "id": 28,
+      "correct_answer": "1942"
+    },
+    {
+      "id": 29,
+      "correct_answer": "Table salt"
+    },
+    {
+      "id": 30,
+      "correct_answer": "Onam"
+    },
+    {
+      "id": 31,
+      "correct_answer": "Albert Einstein"
+    },
+    {
+      "id": 32,
+      "correct_answer": "Godavari"
+    },
+    {
+      "id": 33,
+      "correct_answer": "Carrying oxygen"
+    },
+    {
+      "id": 34,
+      "correct_answer": "Banyan tree"
+    },
+    {
+      "id": 35,
+      "correct_answer": "Evaporation"
+    },
+    {
+      "id": 36,
+      "correct_answer": "Shah Jahan"
+    },
+    {
+      "id": 37,
+      "correct_answer": "H₂O"
+    },
+    {
+      "id": 38,
+      "correct_answer": "Odisha"
+    },
+    {
+      "id": 39,
+      "correct_answer": "Ohm"
+    },
+    {
+      "id": 40,
+      "correct_answer": "Sardar Vallabhbhai Patel"
+    },
+    {
+      "id": 41,
+      "correct_answer": "Joule"
+    },
+    {
+      "id": 42,
+      "correct_answer": "Pratibha Patil"
+    },
+    {
+      "id": 43,
+      "correct_answer": "Maharashtra"
+    },
+    {
+      "id": 44,
+      "correct_answer": "Astronomy"
+    },
+    {
+      "id": 45,
+      "correct_answer": "Uttar Pradesh"
+    },
+    {
+      "id": 46,
+      "correct_answer": "Carbon Dioxide"
+    },
+    {
+      "id": 47,
+      "correct_answer": "A.P.J. Abdul Kalam"
+    },
+    {
+      "id": 48,
+      "correct_answer": "Na"
+    },
+    {
+      "id": 49,
+      "correct_answer": "Assam"
+    },
+    {
+      "id": 50,
+      "correct_answer": "Crust"
+    },
+    {
+      "id": 51,
+      "correct_answer": "Plasma"
+    },
+    {
+      "id": 52,
+      "correct_answer": "Port Blair"
+    },
+    {
+      "id": 53,
+      "correct_answer": "Support and protection"
+    },
+    {
+      "id": 54,
+      "correct_answer": "Rakesh Sharma"
+    },
+    {
+      "id": 55,
+      "correct_answer": "Chlorine"
+    },
+    {
+      "id": 56,
+      "correct_answer": "Rajya Sabha"
+    },
+    {
+      "id": 57,
+      "correct_answer": "Second"
+    },
+    {
+      "id": 58,
+      "correct_answer": "Thar Desert"
+    },
+    {
+      "id": 59,
+      "correct_answer": "He"
+    },
+    {
+      "id": 60,
+      "correct_answer": "Hyderabad"
+    },
+    {
+      "id": 61,
+      "correct_answer": "Mercury"
+    },
+    {
+      "id": 62,
+      "correct_answer": "Gujarat"
+    },
+    {
+      "id": 63,
+      "correct_answer": "Methane"
+    },
+    {
+      "id": 64,
+      "correct_answer": "Chandigarh"
+    },
+    {
+      "id": 65,
+      "correct_answer": "Karnam Malleswari"
+    },
+    {
+      "id": 66,
+      "correct_answer": "Newton"
+    },
+    {
+      "id": 67,
+      "correct_answer": "Kuchipudi"
+    },
+    {
+      "id": 68,
+      "correct_answer": "Sublimation"
+    },
+    {
+      "id": 69,
+      "correct_answer": "Rajendra Prasad"
+    },
+    {
+      "id": 70,
+      "correct_answer": "Citric acid"
+    },
+    {
+      "id": 71,
+      "correct_answer": "Ampere"
+    },
+    {
+      "id": 72,
+      "correct_answer": "Gangotri"
+    },
+    {
+      "id": 73,
+      "correct_answer": "Polio"
+    },
+    {
+      "id": 74,
+      "correct_answer": "Diwali"
+    },
+    {
+      "id": 75,
+      "correct_answer": "Ag"
+    },
+    {
+      "id": 76,
+      "correct_answer": "Karnataka"
+    },
+    {
+      "id": 77,
+      "correct_answer": "Ornithology"
+    },
+    {
+      "id": 78,
+      "correct_answer": "Subhas Chandra Bose"
+    },
+    {
+      "id": 79,
+      "correct_answer": "Stratosphere"
+    },
+    {
+      "id": 80,
+      "correct_answer": "Lucknow"
+    },
+    {
+      "id": 81,
+      "correct_answer": "Nitrogen"
+    },
+    {
+      "id": 82,
+      "correct_answer": "Odisha"
+    },
+    {
+      "id": 83,
+      "correct_answer": "Iron oxide"
+    },
+    {
+      "id": 84,
+      "correct_answer": "Hemoglobin"
+    },
+    {
+      "id": 85,
+      "correct_answer": "Bachendri Pal"
+    },
+    {
+      "id": 86,
+      "correct_answer": "Watt"
+    },
+    {
+      "id": 87,
+      "correct_answer": "Udaipur"
+    },
+    {
+      "id": 88,
+      "correct_answer": "Maharashtra"
+    },
+    {
+      "id": 89,
+      "correct_answer": "Charles Darwin"
+    },
+    {
+      "id": 90,
+      "correct_answer": "Sri Lanka"
+    },
+    {
+      "id": 91,
+      "correct_answer": "Paleontology"
+    },
+    {
+      "id": 92,
+      "correct_answer": "Telangana"
+    },
+    {
+      "id": 93,
+      "correct_answer": "Yamuna"
+    },
+    {
+      "id": 94,
+      "correct_answer": "Freezing"
+    },
+    {
+      "id": 95,
+      "correct_answer": "Patna"
+    },
+    {
+      "id": 96,
+      "correct_answer": "Nitrous Oxide"
+    },
+    {
+      "id": 97,
+      "correct_answer": "Kaziranga National Park"
+    },
+    {
+      "id": 98,
+      "correct_answer": "Mahatma Gandhi"
+    },
+    {
+      "id": 99,
+      "correct_answer": "To prevent a disease"
+    },
+    {
+      "id": 100,
+      "correct_answer": "Goa"
+    },
+    {
+      "id": 101,
+      "correct_answer": "Big Bang Theory"
+    },
+    {
+      "id": 102,
+      "correct_answer": "Jaipur"
+    },
+    {
+      "id": 103,
+      "correct_answer": "Iris"
+    },
+    {
+      "id": 104,
+      "correct_answer": "Mahatma Gandhi"
+    },
+    {
+      "id": 105,
+      "correct_answer": "O"
+    },
+    {
+      "id": 106,
+      "correct_answer": "Amritsar"
+    },
+    {
+      "id": 107,
+      "correct_answer": "Neuron"
+    },
+    {
+      "id": 108,
+      "correct_answer": "Ganges River Dolphin"
+    },
+    {
+      "id": 109,
+      "correct_answer": "Kelvin"
+    },
+    {
+      "id": 110,
+      "correct_answer": "Sutlej"
+    },
+    {
+      "id": 111,
+      "correct_answer": "Heart"
+    },
+    {
+      "id": 112,
+      "correct_answer": "Nagaland"
+    },
+    {
+      "id": 113,
+      "correct_answer": "Oxygen"
+    },
+    {
+      "id": 114,
+      "correct_answer": "Nalanda"
+    },
+    {
+      "id": 115,
+      "correct_answer": "Scattering of light"
+    },
+    {
+      "id": 116,
+      "correct_answer": "Nile"
+    },
+    {
+      "id": 117,
+      "correct_answer": "Gravity"
+    },
+    {
+      "id": 118,
+      "correct_answer": "Mumbai"
+    },
+    {
+      "id": 119,
+      "correct_answer": "Chemical energy"
+    },
+    {
+      "id": 120,
+      "correct_answer": "Lotus"
+    },
+    {
+      "id": 121,
+      "correct_answer": "Carbon"
+    },
+    {
+      "id": 122,
+      "correct_answer": "China and Mongolia"
+    },
+    {
+      "id": 123,
+      "correct_answer": "Entomology"
+    },
+    {
+      "id": 124,
+      "correct_answer": "Bharat Ratna"
+    },
+    {
+      "id": 125,
+      "correct_answer": "To absorb sunlight for photosynthesis"
+    },
+    {
+      "id": 126,
+      "correct_answer": "Gujarat"
+    },
+    {
+      "id": 127,
+      "correct_answer": "Saturn"
+    },
+    {
+      "id": 128,
+      "correct_answer": "Odisha"
+    },
+    {
+      "id": 129,
+      "correct_answer": "He"
+    },
+    {
+      "id": 130,
+      "correct_answer": "Indira Gandhi"
+    },
+    {
+      "id": 131,
+      "correct_answer": "Geology"
+    },
+    {
+      "id": 132,
+      "correct_answer": "West Bengal"
+    },
+    {
+      "id": 133,
+      "correct_answer": "Dadasaheb Phalke"
+    },
+    {
+      "id": 134,
+      "correct_answer": "Kilogram"
+    },
+    {
+      "id": 135,
+      "correct_answer": "India Gate"
+    },
+    {
+      "id": 136,
+      "correct_answer": "H₂SO₄"
+    },
+    {
+      "id": 137,
+      "correct_answer": "Dengue"
+    },
+    {
+      "id": 138,
+      "correct_answer": "Padma"
+    },
+    {
+      "id": 139,
+      "correct_answer": "Neptune"
+    },
+    {
+      "id": 140,
+      "correct_answer": "Kerala"
+    },
+    {
+      "id": 141,
+      "correct_answer": "Gorilla"
+    },
+    {
+      "id": 142,
+      "correct_answer": "Chilika Lake"
+    },
+    {
+      "id": 143,
+      "correct_answer": "Pascal"
+    },
+    {
+      "id": 144,
+      "correct_answer": "Andhra Pradesh"
+    },
+    {
+      "id": 145,
+      "correct_answer": "Pb"
+    },
+    {
+      "id": 146,
+      "correct_answer": "Gir National Park"
+    },
+    {
+      "id": 147,
+      "correct_answer": "Gas"
+    },
+    {
+      "id": 148,
+      "correct_answer": "Ashapurna Devi"
+    },
+    {
+      "id": 149,
+      "correct_answer": "Melting"
+    },
+    {
+      "id": 150,
+      "correct_answer": "Maharashtra and Karnataka"
+    }
+  ]
+  

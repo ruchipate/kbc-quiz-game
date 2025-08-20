@@ -1,0 +1,75 @@
+body {
+    background: radial-gradient(circle at center, #0f172a 0%, #000 100%);
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+  
+  .game-container {
+    max-width: 600px;
+    margin: auto;
+    padding: 40px 20px;
+  }
+  
+  .title {
+    font-size: 2.5em;
+    color: gold;
+    text-shadow: 2px 2px 8px #ffd700;
+    margin-bottom: 40px;
+  }
+  
+  #question-box {
+    font-size: 1.5em;
+    margin: 20px auto;
+    padding: 20px;
+    background: #1e293b;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #0ea5e9;
+  }
+  
+  #options-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+  }
+  
+  .option-btn {
+    background: #334155;
+    color: white;
+    padding: 15px;
+    font-size: 1em;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .option-btn:hover {
+    background: #0ea5e9;
+    color: black;
+    border-color: gold;
+  }
+  
+  .option-btn.correct {
+    background: #16a34a;
+    color: #fff;
+    border-color: #16a34a;
+  }
+  
+  .option-btn.wrong {
+    background: #dc2626;
+    color: #fff;
+    border-color: #dc2626;
+  }
+  
+  .footer {
+    margin-top: 30px;
+    font-size: 1.2em;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+  }
+  
